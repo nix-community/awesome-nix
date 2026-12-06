@@ -365,3 +365,4 @@ A curated list of the best resources in the Nix community.
 * [NixCon](https://nixcon.org/) - The annual community conference for contributors and users of Nix and NixOS.
 * [Wiki (Official)](https://wiki.nixos.org/wiki/Main_Page)
 * [Wiki (Unofficial)](https://nixos.wiki/wiki/Main_Page)
+- [cisa-kev-nvd-cve-vulnerability-mcp](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for querying CISA KEV and NIST NVD CVE vulnerability records.
