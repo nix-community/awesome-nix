@@ -208,6 +208,7 @@ A curated list of the best resources in the Nix community.
 
 ## DevOps
 
+* [Gradient](https://github.com/wavelens/gradient) - A Nix-based continuous integration system for flake evaluation, building derivations across distributed workers, and serving the results from a built-in binary cache.
 * [Nix GitLab CI](https://gitlab.com/TECHNOFAB/nix-gitlab-ci) - Define GitLab CI pipelines in pure Nix with full access to all Nix packages (incl. caching).
 * [nixidy](https://github.com/arnarg/nixidy) - Kubernetes GitOps with Nix and Argo CD.
 * [Standard](https://github.com/divnix/std) - An opinionated Nix Flakes framework to keep Nix code in large projects organized, accompanied by a friendly CLI/TUI optized for DevOps scenarios.
